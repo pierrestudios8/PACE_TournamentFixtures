@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "Display-only scores, keyed by fixture id. Written by the scheduled fetcher. Never feeds Figma assets.",
-  "updated": "2026-11-26T06:06:08Z",
+  "updated": "2026-11-29T22:24:03Z",
   "results": {
     "icc-01": {
       "score": "1–0",
@@ -9180,6 +9180,134 @@
       "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
       "confirmed": false,
       "at": "2026-11-26T06:06:08Z"
+    },
+    "u17m-57": {
+      "score": "1–3",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-58": {
+      "score": "1–3",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-59": {
+      "score": "1–1",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-60": {
+      "score": "7–0",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-61": {
+      "score": "0–2",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-62": {
+      "score": "0–6",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-63": {
+      "score": "0–2",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-64": {
+      "score": "8–0",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-65": {
+      "score": "0–3",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-66": {
+      "score": "3–1",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-67": {
+      "score": "1–0",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-68": {
+      "score": "0–1",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-69": {
+      "score": "0–0",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-70": {
+      "score": "3–1",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-71": {
+      "score": "0–7",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
+    },
+    "u17m-72": {
+      "score": "0–1",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/standings/_/league/fifa.world.u17 (group tables reconcile GP/F/A)",
+      "confirmed": false,
+      "at": "2026-11-29T22:24:03Z"
     }
   }
 }
