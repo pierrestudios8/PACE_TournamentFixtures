@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Canonical schedule. Human-approved only — this file feeds the Figma rollout. The results fetcher must never write here.",
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "tournaments": [
   {
    "id": "nzl",
@@ -4093,10 +4093,10 @@
     "stage": "Round of 16",
     "group": null,
     "date": "2026-12-03",
-    "ko": null,
-    "home": "Winner M73",
-    "away": "Winner M88",
-    "venue": "Aspire Zone (pitch TBC)",
+    "ko": "19:00",
+    "home": "Spain",
+    "away": "Republic of Ireland",
+    "venue": "Aspire Zone, Pitch 7",
     "tz": "Asia/Qatar"
    },
    {
@@ -4117,10 +4117,10 @@
     "stage": "Round of 16",
     "group": null,
     "date": "2026-12-03",
-    "ko": null,
-    "home": "Winner M75",
-    "away": "Winner M86",
-    "venue": "Aspire Zone (pitch TBC)",
+    "ko": "16:00",
+    "home": "Italy",
+    "away": "Belgium",
+    "venue": "Aspire Zone, Pitch 3",
     "tz": "Asia/Qatar"
    },
    {
@@ -4153,10 +4153,10 @@
     "stage": "Round of 16",
     "group": null,
     "date": "2026-12-03",
-    "ko": null,
-    "home": "Winner M78",
-    "away": "Winner M83",
-    "venue": "Aspire Zone (pitch TBC)",
+    "ko": "18:00",
+    "home": "Brazil",
+    "away": "Morocco",
+    "venue": "Aspire Zone, Pitch 2",
     "tz": "Asia/Qatar"
    },
    {
@@ -4177,10 +4177,10 @@
     "stage": "Round of 16",
     "group": null,
     "date": "2026-12-03",
-    "ko": null,
-    "home": "Winner M80",
-    "away": "Winner M81",
-    "venue": "Aspire Zone (pitch TBC)",
+    "ko": "17:00",
+    "home": "Croatia",
+    "away": "Argentina",
+    "venue": "Aspire Zone, Pitch 5",
     "tz": "Asia/Qatar"
    },
    {
