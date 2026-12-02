@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "Display-only scores, keyed by fixture id. Written by the scheduled fetcher. Never feeds Figma assets.",
-  "updated": "2026-12-01T11:05:54Z",
+  "updated": "2026-12-02T09:09:18Z",
   "results": {
     "icc-01": {
       "score": "1–0",
@@ -9374,6 +9374,71 @@
       "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261130/league/fifa.world.u17",
       "confirmed": false,
       "at": "2026-12-01T11:05:54Z"
+    },
+    "u17m-76": {
+      "score": "4–1",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-84": {
+      "score": "0–2",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-74": {
+      "score": "0–3",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-79": {
+      "score": "4–2",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-77": {
+      "score": "1–1",
+      "pens": "4–3",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-87": {
+      "score": "1–2",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-82": {
+      "score": "1–0",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
+    },
+    "u17m-85": {
+      "score": "2–0",
+      "status": "FT",
+      "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/scores-fixtures",
+      "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261201/league/fifa.world.u17",
+      "confirmed": false,
+      "at": "2026-12-02T09:09:18Z"
     }
   }
 }
