@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Canonical schedule. Human-approved only — this file feeds the Figma rollout. The results fetcher must never write here.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "tournaments": [
   {
    "id": "nzl",
@@ -4261,10 +4261,10 @@
     "stage": "Play-off for third place",
     "group": null,
     "date": "2026-12-13",
-    "ko": null,
+    "ko": "15:30",
     "home": "Loser M101",
     "away": "Loser M102",
-    "venue": "Aspire Zone (pitch TBC)",
+    "venue": "Aspire Zone, Pitch 2",
     "tz": "Asia/Qatar"
    },
    {
@@ -4273,7 +4273,7 @@
     "stage": "Final",
     "group": null,
     "date": "2026-12-13",
-    "ko": null,
+    "ko": "19:00",
     "home": "Winner M101",
     "away": "Winner M102",
     "venue": "Ahmad bin Ali Stadium",
