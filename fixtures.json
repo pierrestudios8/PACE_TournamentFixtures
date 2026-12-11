@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Canonical schedule. Human-approved only — this file feeds the Figma rollout. The results fetcher must never write here.",
- "updated": "2026-12-03",
+ "updated": "2026-12-11",
  "tournaments": [
   {
    "id": "nzl",
@@ -4190,9 +4190,9 @@
     "group": null,
     "date": "2026-12-07",
     "ko": null,
-    "home": "Winner M89",
-    "away": "Winner M96",
-    "venue": "Aspire Zone (pitch TBC)",
+    "home": "Spain",
+    "away": "Argentina",
+    "venue": "Aspire Zone, Pitch 2",
     "tz": "Asia/Qatar"
    },
    {
@@ -4202,9 +4202,9 @@
     "group": null,
     "date": "2026-12-07",
     "ko": null,
-    "home": "Winner M90",
-    "away": "Winner M95",
-    "venue": "Aspire Zone (pitch TBC)",
+    "home": "Japan",
+    "away": "France",
+    "venue": "Aspire Zone, Pitch 5",
     "tz": "Asia/Qatar"
    },
    {
@@ -4214,9 +4214,9 @@
     "group": null,
     "date": "2026-12-07",
     "ko": null,
-    "home": "Winner M91",
-    "away": "Winner M94",
-    "venue": "Aspire Zone (pitch TBC)",
+    "home": "Italy",
+    "away": "Brazil",
+    "venue": "Aspire Zone, Pitch 7",
     "tz": "Asia/Qatar"
    },
    {
@@ -4226,9 +4226,9 @@
     "group": null,
     "date": "2026-12-07",
     "ko": null,
-    "home": "Winner M92",
-    "away": "Winner M93",
-    "venue": "Aspire Zone (pitch TBC)",
+    "home": "Mali",
+    "away": "Senegal",
+    "venue": "Aspire Zone, Pitch 3",
     "tz": "Asia/Qatar"
    },
    {
@@ -4238,9 +4238,9 @@
     "group": null,
     "date": "2026-12-10",
     "ko": null,
-    "home": "Winner M97",
-    "away": "Winner M100",
-    "venue": "Aspire Zone (pitch TBC)",
+    "home": "Spain",
+    "away": "Senegal",
+    "venue": "Aspire Zone, Pitch 7",
     "tz": "Asia/Qatar"
    },
    {
@@ -4250,9 +4250,9 @@
     "group": null,
     "date": "2026-12-10",
     "ko": null,
-    "home": "Winner M98",
-    "away": "Winner M99",
-    "venue": "Aspire Zone (pitch TBC)",
+    "home": "France",
+    "away": "Italy",
+    "venue": "Aspire Zone, Pitch 2",
     "tz": "Asia/Qatar"
    },
    {
@@ -4262,8 +4262,8 @@
     "group": null,
     "date": "2026-12-13",
     "ko": "15:30",
-    "home": "Loser M101",
-    "away": "Loser M102",
+    "home": "Senegal",
+    "away": "France",
     "venue": "Aspire Zone, Pitch 2",
     "tz": "Asia/Qatar"
    },
@@ -4274,8 +4274,8 @@
     "group": null,
     "date": "2026-12-13",
     "ko": "19:00",
-    "home": "Winner M101",
-    "away": "Winner M102",
+    "home": "Spain",
+    "away": "Italy",
     "venue": "Ahmad bin Ali Stadium",
     "tz": "Asia/Qatar"
    }
