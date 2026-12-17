@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Canonical schedule. Human-approved only — this file feeds the Figma rollout. The results fetcher must never write here.",
- "updated": "2026-12-11",
+ "updated": "2026-12-17",
  "tournaments": [
   {
    "id": "nzl",
@@ -123,6 +123,10 @@
    "id": "icc",
    "name": "FIFA Intercontinental Cup 2026",
    "short": "Intercontinental Cup",
+   "winner": {
+    "team": "Paris Saint-Germain",
+    "detail": "Intercontinental Cup final, 16 Dec"
+   },
    "badge": "Intercontinental Cup",
    "host": "Multiple hosts",
    "start": "2026-08-26",
@@ -203,6 +207,10 @@
    "id": "u17m",
    "name": "FIFA U-17 World Cup Qatar 2026",
    "short": "U-17 World Cup",
+   "winner": {
+    "team": "Italy",
+    "detail": "3–1 v Spain in the final, 13 Dec"
+   },
    "badge": "Qatar 2026",
    "host": "Qatar",
    "start": "2026-11-19",

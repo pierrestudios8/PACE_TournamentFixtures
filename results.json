@@ -1,7 +1,7 @@
 {
   "version": 1,
   "note": "Display-only scores, keyed by fixture id. Written by the scheduled fetcher. Never feeds Figma assets.",
-  "updated": "2026-12-11T05:59:45Z",
+  "updated": "2026-12-17T10:07:51Z",
   "results": {
     "icc-01": {
       "score": "1–0",
@@ -9555,6 +9555,22 @@
       "corroboration": "https://www.espn.com/soccer/schedule/_/date/20261210/league/fifa.world.u17",
       "confirmed": false,
       "at": "2026-12-11T05:59:45Z"
+    },
+    "u17m-104": {
+      "score": "1–3",
+      "status": "FT",
+      "source": "https://www.espn.com/soccer/schedule/_/date/20261210/league/fifa.world.u17",
+      "corroboration": "https://kuwaittimes.com/article/55546/sports/other-sports/italy-clinch-fifa-u-17-wcup-title/",
+      "confirmed": false,
+      "at": "2026-12-17T10:07:51Z"
+    },
+    "u17m-103": {
+      "score": "1–0",
+      "status": "FT",
+      "source": "https://www.espn.com/soccer/schedule/_/date/20261210/league/fifa.world.u17",
+      "corroboration": "https://kuwaittimes.com/article/55546/sports/other-sports/italy-clinch-fifa-u-17-wcup-title/",
+      "confirmed": false,
+      "at": "2026-12-17T10:07:51Z"
     }
   }
 }
